@@ -1,4 +1,4 @@
-public class Employee extends Human {
+public class Employee extends Human implements IWork, IStudy {
     private static int employeeCount = 0;
     private String job;
     private float salary;
@@ -13,6 +13,23 @@ public class Employee extends Human {
     public void greet() {
         System.out.println("I am an employee.");
     }
+    @Override
+    public void drinkCoffee() {
+        System.out.println("Employee is drinking coffee.");
+    }
+    @Override
+    public void work() {
+        System.out.println("Employee is working.");
+    }
+    @Override
+    public void sleep() {
+        System.out.println("Employee is sleeping.");
+    }
+    @Override
+    public void study() {
+        System.out.println("Employee is studying.");
+    }
+
     public float getSalary() {
         return salary;
     }

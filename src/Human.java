@@ -1,7 +1,7 @@
-public class Human {
-    private int age;
-    private String name;
-    private boolean isFemale;
+public abstract class Human {
+    protected int age;
+    protected String name;
+    protected boolean isFemale;
 
             public Human(int age, String name, boolean isFemale) {
                 this.age = age;
@@ -27,8 +27,6 @@ public class Human {
             public void setFemale(boolean female) {
                 this.isFemale = female;
             }
-            public void greet() {
-                System.out.println("Hi my name is " + name);
-            }
+            public abstract void greet();
 
 }

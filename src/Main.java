@@ -2,8 +2,8 @@ import java.util.Scanner;
 public class Main {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
-        Employee employee1 = new Employee(18,"Balym",true,"English",24.2f);
-        Student student1 = new Student(17, "Balek",true,"446885", 2.9f);
+        Employee employee1 = new Employee(18, "Balek", true, "English", 24.2f);
+        Student student1 = new Student(17, "Balym", true, "446885", 2.9f, "Kenzhemurat");
         System.out.println("Enter student name: ");
         student1.setName(input.nextLine());
         input.nextLine();
@@ -22,6 +22,19 @@ public class Main {
         System.out.println(student1.getGpa());
         student1.greet();
         employee1.greet();
+
+        Human human1 = new Student(
+                17, "Balym", true, "446885", 2.9f, "Kenzhemurat"
+
+        );
+        Human human2 = new Employee(18, "Balek", true, "English", 24.2f);
+        IStudy studyRef = student1;
+        IWork workRef = employee1;
+        studyRef.study();
+        studyRef.sleep();
+        workRef.work();
+        workRef.drinkCoffee();
     }
+
 
 }
